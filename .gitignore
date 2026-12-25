@@ -1,0 +1,7 @@
+# Личные данные сюда не попадают
+*.json
+!js/package.json
+*.sqlite3*
+.env
+*.txt
+*.csv
